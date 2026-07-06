@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0a0b0e"/>
+  <g transform="translate(9,6) scale(0.72)">
+    <g fill="#5b93d6">
+      <rect x="27" y="5" width="2.2" height="10" rx="1.1"/>
+      <rect x="31" y="4" width="2.2" height="11" rx="1.1"/>
+      <rect x="35" y="5" width="2.2" height="10" rx="1.1"/>
+      <rect x="20" y="13" width="24" height="3.2" rx="1.6"/>
+    </g>
+    <g fill="none" stroke="#5b93d6" stroke-width="5" stroke-linecap="round">
+      <path d="M22 16 C12 14 7 19 9 26"/>
+      <path d="M42 16 C52 14 57 19 55 26"/>
+    </g>
+    <circle cx="9" cy="25" r="3.4" fill="#5b93d6"/>
+    <circle cx="55" cy="25" r="3.4" fill="#5b93d6"/>
+    <path fill="#5b93d6" fill-rule="evenodd" d="M13 26 C9 40 13 53 32 58 C51 53 55 40 51 26 C46 33 41 47 32 47 C23 47 18 33 13 26 Z M22 39 m -4.2 0 a 4.2 5.2 0 1 0 8.4 0 a 4.2 5.2 0 1 0 -8.4 0 Z M42 39 m -4.2 0 a 4.2 5.2 0 1 0 8.4 0 a 4.2 5.2 0 1 0 -8.4 0 Z"/>
+    <g stroke="#5b93d6" stroke-width="1.6" stroke-linecap="round">
+      <line x1="28" y1="17" x2="28" y2="46"/>
+      <line x1="32" y1="17" x2="32" y2="47"/>
+      <line x1="36" y1="17" x2="36" y2="46"/>
+    </g>
+    <path fill="#5b93d6" d="M32 57 L36.5 62 L32 68 L27.5 62 Z"/>
+  </g>
+</svg>
